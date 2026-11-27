@@ -1,3 +1,15 @@
+---
+
+---
+---
+name: database-design
+description: Expert database design specializing in data layer design from scratch, technology selection, schema modeling, and scalable database architectures.
+risk: unknown
+source: community
+date_added: '2026-02-27'
+---
+Database Design
+
 # Schema Design Principles
 
 > Normalization, primary keys, timestamps, relationships.
