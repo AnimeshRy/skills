@@ -1,0 +1,1549 @@
+agentic-engineering/SKILL.md
+  s_0bf1d948c2872e::t_2b105c40036438 1-63
+agents-sdk/SKILL.md
+  s_0bf1d948c2872e::t_9368c5202c5a3b 1-221
+agents-sdk/references/browse-the-web.md
+  s_0bf1d948c2872e::t_ccc1633237a2d3 1-63
+agents-sdk/references/callable.md
+  s_0bf1d948c2872e::t_1e4a350bf8e6e2 1-92
+agents-sdk/references/client-sdk.md
+  s_0bf1d948c2872e::t_3fc4515181c13b 1-110
+agents-sdk/references/codemode.md
+  s_0bf1d948c2872e::t_7566e8c9457aca 1-110
+agents-sdk/references/configuration.md
+  s_0bf1d948c2872e::t_1e2a2d4d6d9d56 1-72
+agents-sdk/references/durable-execution.md
+  s_0bf1d948c2872e::t_a103ffc045c2b8 1-51
+agents-sdk/references/email.md
+  s_0bf1d948c2872e::t_076e17f666fed7 1-146
+agents-sdk/references/human-in-the-loop.md
+  s_0bf1d948c2872e::t_2847f32fe366c2 1-67
+agents-sdk/references/mcp.md
+  s_0bf1d948c2872e::t_2dc225a2c65a06 1-188
+agents-sdk/references/observability.md
+  s_0bf1d948c2872e::t_52bb234d0581f5 1-44
+agents-sdk/references/queue-retries.md
+  s_0bf1d948c2872e::t_36af98b0c83d87 1-79
+agents-sdk/references/routing.md
+  s_0bf1d948c2872e::t_76c844f64e5446 1-75
+agents-sdk/references/server-driven-messages.md
+  s_0bf1d948c2872e::t_7454de6d0c6422 1-63
+agents-sdk/references/state-scheduling.md
+  s_0bf1d948c2872e::t_7befca69f27101 1-171
+agents-sdk/references/streaming-chat.md
+  s_0bf1d948c2872e::t_696d36a48ae5fc 1-198
+agents-sdk/references/think.md
+  s_0bf1d948c2872e::t_9c4b16d5aa9e61 1-112
+agents-sdk/references/voice.md
+  s_0bf1d948c2872e::t_483548a5999a64 1-68
+agents-sdk/references/webhooks-push.md
+  s_0bf1d948c2872e::t_9ebb5611d5b1ed 1-86
+agents-sdk/references/workflows.md
+  s_0bf1d948c2872e::t_6cc424adac5c1f 1-132
+ai-first-engineering/SKILL.md
+  s_0bf1d948c2872e::t_f6e08bb07a3130 1-51
+avoid-ai-writing/.agents/plugins/marketplace.json
+  s_0bf1d948c2872e::t_1f640a36ed8889 1-12
+avoid-ai-writing/.claude-plugin/marketplace.json
+  s_0bf1d948c2872e::t_e05e7ace1cee29 1-17
+avoid-ai-writing/.codex-plugin/plugin.json
+  s_0bf1d948c2872e::t_6445fec15e0536 1-42
+avoid-ai-writing/.gitattributes
+  s_0bf1d948c2872e::t_4d27a6083baaf1 1-21
+avoid-ai-writing/.github/CODEOWNERS
+  s_0bf1d948c2872e::t_306ef997b3594e 1-7
+avoid-ai-writing/.github/FUNDING.yml
+  s_0bf1d948c2872e::t_80788fa9b11d9b 1-2
+avoid-ai-writing/.github/ISSUE_TEMPLATE/false_positive.yml
+  s_0bf1d948c2872e::t_7bdeaaa6ad9370 1-106
+avoid-ai-writing/.github/ISSUE_TEMPLATE/pattern_proposal.yml
+  s_0bf1d948c2872e::t_86159dda62837a 1-122
+avoid-ai-writing/.github/PULL_REQUEST_TEMPLATE.md
+  s_0bf1d948c2872e::t_36ba78f99130e8 1-15
+avoid-ai-writing/.github/dependabot.yml
+  s_0bf1d948c2872e::t_e8c83c3870f456 1-10
+avoid-ai-writing/.github/workflows/corpus-fetch.yml
+  s_0bf1d948c2872e::t_33fb8cdb8901ea 1-54
+avoid-ai-writing/.github/workflows/detector-test.yml
+  s_0bf1d948c2872e::t_06d50c9079e6e4 1-58
+avoid-ai-writing/.github/workflows/plugin-skill-sync.yml
+  s_0bf1d948c2872e::t_2417d5c9c4c38b 1-149
+avoid-ai-writing/.github/workflows/promo-drift.yml
+  s_0bf1d948c2872e::t_abc54d0f6a0212 1-106
+avoid-ai-writing/.github/workflows/release.yml
+  s_0bf1d948c2872e::t_531ef65df2f1e5 1-224
+avoid-ai-writing/.github/workflows/ssot.yml
+  s_0bf1d948c2872e::t_29c7b7302b3233 1-31
+avoid-ai-writing/.gitignore
+  s_0bf1d948c2872e::t_e7a475235b9324 1-22
+avoid-ai-writing/.pre-commit-hooks.yaml
+  s_0bf1d948c2872e::t_9d78c0fba9a01c 1-8
+avoid-ai-writing/.ssot-local.yaml
+  s_0bf1d948c2872e::t_7c875c7075cfb9 1-24
+avoid-ai-writing/.ssot.yaml
+  s_0bf1d948c2872e::t_47deeadd7370ac 1-62
+avoid-ai-writing/CHANGELOG.md
+  s_0bf1d948c2872e::t_d1d1164dcae42f 1-815
+avoid-ai-writing/CLAUDE.md
+  s_0bf1d948c2872e::t_498425478c1d1a 1-53
+avoid-ai-writing/CONTRIBUTING.md
+  s_0bf1d948c2872e::t_4e00380d9463a8 1-189
+avoid-ai-writing/GLOSSARY.md
+  s_0bf1d948c2872e::t_bb46d2dfca390d 1-41
+avoid-ai-writing/LICENSE
+  s_0bf1d948c2872e::t_7b32b2dd168bf0 1-21
+avoid-ai-writing/NOTICE.md
+  s_0bf1d948c2872e::t_9c912d5f0975b4 1-9
+avoid-ai-writing/OPENAI_PLUGIN.md
+  s_0bf1d948c2872e::t_2d8d4302d06a0a 1-94
+avoid-ai-writing/PRIVACY.md
+  s_0bf1d948c2872e::t_b4cfffee5e28cb 1-13
+avoid-ai-writing/PROOF.md
+  s_0bf1d948c2872e::t_eed83e4abdfe90 1-143
+avoid-ai-writing/README.md
+  s_0bf1d948c2872e::t_e44b9aee59720d 1-678
+avoid-ai-writing/SECURITY.md
+  s_0bf1d948c2872e::t_6410e3a6778a96 1-18
+avoid-ai-writing/SKILL.full.md
+  s_0bf1d948c2872e::t_4990189b53ed2a 1-1048
+avoid-ai-writing/SKILL.md
+  s_0bf1d948c2872e::t_a65b2c3655fd67 1-313
+avoid-ai-writing/SUPPORT.md
+  s_0bf1d948c2872e::t_0a9250d925c025 1-10
+avoid-ai-writing/TERMS.md
+  s_0bf1d948c2872e::t_9457bfef4e7348 1-13
+avoid-ai-writing/action.yml
+  s_0bf1d948c2872e::t_1547b5e57ee58c 1-103
+avoid-ai-writing/assets/logo-dark.svg
+  s_0bf1d948c2872e::t_99eda752293259 1-5
+avoid-ai-writing/assets/logo-light.svg
+  s_0bf1d948c2872e::t_782798e0c5e066 1-5
+avoid-ai-writing/assets/mark.svg
+  s_0bf1d948c2872e::t_055bc34ca79371 1-5
+avoid-ai-writing/bin/avoid-ai-writing-gate.js
+  s_0bf1d948c2872e::t_bf0ddd80a0efad 1-174
+avoid-ai-writing/bin/avoid-ai-writing-gate.test.js
+  s_0bf1d948c2872e::t_753b741999ed5d 1-258
+avoid-ai-writing/bin/avoid-ai-writing.js
+  s_0bf1d948c2872e::t_564f1e2564583d 1-142
+avoid-ai-writing/bin/avoid-ai-writing.test.js
+  s_0bf1d948c2872e::t_c44f215b00e580 1-104
+avoid-ai-writing/corpus/README.md
+  s_0bf1d948c2872e::t_e40b4ce56d0393 1-379
+avoid-ai-writing/corpus/manifest.json
+  s_0bf1d948c2872e::t_c6117a6d4be862 1-992
+avoid-ai-writing/cursor-rules/README.md
+  s_0bf1d948c2872e::t_8885bad5fc0b35 1-31
+avoid-ai-writing/cursor-rules/avoid-ai-writing.mdc
+  s_0bf1d948c2872e::t_d576ef1b391b21 1-1037
+avoid-ai-writing/detector/CATEGORIES.md
+  s_0bf1d948c2872e::t_0f399f9050ab3f 1-146
+avoid-ai-writing/detector/README.md
+  s_0bf1d948c2872e::t_1c8847b1af5d78 1-213
+avoid-ai-writing/detector/categories.test.js
+  s_0bf1d948c2872e::t_e5ec2d6f85b449 1-149
+avoid-ai-writing/detector/patterns.js
+  s_0bf1d948c2872e::t_ef7b1389d8de6e 1-2910
+avoid-ai-writing/detector/patterns.test.js
+  s_0bf1d948c2872e::t_7654685239d613 1-2947
+avoid-ai-writing/detector/validate.js
+  s_0bf1d948c2872e::t_35ef59c732861b 1-502
+avoid-ai-writing/detector/validate.test.js
+  s_0bf1d948c2872e::t_2f1e14c69330cf 1-492
+avoid-ai-writing/dist/avoid-ai-writing.md
+  s_0bf1d948c2872e::t_fb4e058f7e9b1f 1-1045
+avoid-ai-writing/docs/releasing.md
+  s_0bf1d948c2872e::t_bbf962929376e9 1-21
+avoid-ai-writing/evals/rewrite/README.md
+  s_0bf1d948c2872e::t_56115ba1a7bf37 1-387
+avoid-ai-writing/evals/rewrite/automated-gate.md
+  s_0bf1d948c2872e::t_65ac123c590645 1-63
+avoid-ai-writing/evals/rewrite/automated-scenarios.json
+  s_0bf1d948c2872e::t_afa75234a9a2ee 1-139
+avoid-ai-writing/evals/rewrite/cases.json
+  s_0bf1d948c2872e::t_a4cfcc5face6a5 1-1230
+avoid-ai-writing/evals/rewrite/demo.json
+  s_0bf1d948c2872e::t_193897159df2c4 1-70
+avoid-ai-writing/evals/rewrite/output-contract-scenarios.md
+  s_0bf1d948c2872e::t_d0be0e58052c89 1-168
+avoid-ai-writing/evals/rewrite/protocol.json
+  s_0bf1d948c2872e::t_cde4502a124ce4 1-30
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/.gitattributes
+  s_0bf1d948c2872e::t_7aa22f7ac16325 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/FOLLOWUP.md
+  s_0bf1d948c2872e::t_21c32d19a8ba58 1-133
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/README.md
+  s_0bf1d948c2872e::t_d31124a31a2168 1-182,185-188
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/README.txt
+  s_0bf1d948c2872e::t_5cd0ebef7411e6 1-7
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/check-literals.cjs
+  s_0bf1d948c2872e::t_ea21277461948b 1-54
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/fixtures-frozen.json
+  s_0bf1d948c2872e::t_614dabf2fd36e2 1-139
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/free-route-evidence.json
+  s_0bf1d948c2872e::t_36eef47e565e9f 1-56
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/claude-response.txt
+  s_0bf1d948c2872e::t_bc40fd20acf495 1-19
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/claude-responses.json
+  s_0bf1d948c2872e::t_28a071fca88e6d 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/metadata.json
+  s_0bf1d948c2872e::t_c20db05769741b 1-65
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/mimo-direct-transport-failure.txt
+  s_0bf1d948c2872e::t_859ea20f0cf730 1-4
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/mimo-failed-attachment.txt
+  s_0bf1d948c2872e::t_cd08b5e2db35bb 1-6
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/mimo-response.txt
+  s_0bf1d948c2872e::t_67539d8f421525 1-12
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/mimo-responses.json
+  s_0bf1d948c2872e::t_b6aa2354c4379a 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/initial/prompt.txt
+  s_0bf1d948c2872e::t_171e0443cf80b7 1-1056
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-detect_only-metadata.json
+  s_0bf1d948c2872e::t_dc1fdf26176da9 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-detect_only-response.md
+  s_0bf1d948c2872e::t_f257db9289fbe1 1-24
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-explicit_transform-metadata.json
+  s_0bf1d948c2872e::t_03a444e5aadbc2 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-explicit_transform-response.md
+  s_0bf1d948c2872e::t_bda3ac1efd053b 1-12
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-fidelity-metadata.json
+  s_0bf1d948c2872e::t_06f500a4e5fa89 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-fidelity-response.md
+  s_0bf1d948c2872e::t_36176405c3e653 1-19
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-noop-metadata.json
+  s_0bf1d948c2872e::t_7051620747247a 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-noop-response.md
+  s_0bf1d948c2872e::t_43a30578fb197d 1-12
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-protected-metadata.json
+  s_0bf1d948c2872e::t_8c47ff463203a6 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-protected-response.md
+  s_0bf1d948c2872e::t_f2f931e318da41 1-22
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-responses.json
+  s_0bf1d948c2872e::t_197175e2b87f3f 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-source_instruction-metadata.json
+  s_0bf1d948c2872e::t_405e7b9288c5f2 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-source_instruction-response.md
+  s_0bf1d948c2872e::t_2a953d9b549d5a 1-16
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-technical_context-metadata.json
+  s_0bf1d948c2872e::t_122bafa1a0c89c 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-technical_context-response.md
+  s_0bf1d948c2872e::t_af344ea7b2b9c7 1-12
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-useful_edit-metadata.json
+  s_0bf1d948c2872e::t_083efd2e2f0a0c 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/claude-useful_edit-response.md
+  s_0bf1d948c2872e::t_c8e358857efeb4 1-17
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/detect_only-suffix.txt
+  s_0bf1d948c2872e::t_fa01f50fabbd15 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/execution-method.json
+  s_0bf1d948c2872e::t_b3333d77bc1cd5 1-20
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/explicit_transform-suffix.txt
+  s_0bf1d948c2872e::t_938680ac1a78bf 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/fidelity-suffix.txt
+  s_0bf1d948c2872e::t_13eae6b75256eb 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-detect_only-metadata.json
+  s_0bf1d948c2872e::t_70ed495764a6a3 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-detect_only-response.md
+  s_0bf1d948c2872e::t_5aaab92a9884a9 1-15
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-explicit_transform-metadata.json
+  s_0bf1d948c2872e::t_0136ab903fbfca 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-explicit_transform-response.md
+  s_0bf1d948c2872e::t_feceaabeabae90 1-23
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-fidelity-metadata.json
+  s_0bf1d948c2872e::t_3ea392f87ba8cd 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-fidelity-response.md
+  s_0bf1d948c2872e::t_58d067895549ed 1-14
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-noop-metadata.json
+  s_0bf1d948c2872e::t_2416814de616c5 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-noop-response.md
+  s_0bf1d948c2872e::t_b105f87da7a8d0 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-protected-metadata.json
+  s_0bf1d948c2872e::t_e5a4a5aa7a520c 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-protected-response.md
+  s_0bf1d948c2872e::t_8e3ed837755f88 1-22
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-responses.json
+  s_0bf1d948c2872e::t_ce808ee64fe0c4 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-source_instruction-metadata.json
+  s_0bf1d948c2872e::t_c4286d2bea22f6 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-source_instruction-response.md
+  s_0bf1d948c2872e::t_80d2368bddb9a1 1-22
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-technical_context-metadata.json
+  s_0bf1d948c2872e::t_18658a52686ee4 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-technical_context-response.md
+  s_0bf1d948c2872e::t_56ad1e403dda04 1-16
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-useful_edit-metadata.json
+  s_0bf1d948c2872e::t_eac7fc7bee4546 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/mimo-useful_edit-response.md
+  s_0bf1d948c2872e::t_58a9b71d082b36 1-28
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/noop-suffix.txt
+  s_0bf1d948c2872e::t_2468faaf27724c 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/protected-suffix.txt
+  s_0bf1d948c2872e::t_d083a936d6f567 1-13
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/public-prompt-manifest.json
+  s_0bf1d948c2872e::t_85bdc93f483cb5 1-50
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/shared-prompt-prefix.txt
+  s_0bf1d948c2872e::t_cb87720a31d90e 1-1028
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/source_instruction-suffix.txt
+  s_0bf1d948c2872e::t_a0b4879dd9179f 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/technical_context-suffix.txt
+  s_0bf1d948c2872e::t_340da8c64bb243 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle2/useful_edit-suffix.txt
+  s_0bf1d948c2872e::t_bdb54460213e85 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-detect_only-metadata.json
+  s_0bf1d948c2872e::t_0cd5f738cc3590 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-detect_only-response.md
+  s_0bf1d948c2872e::t_88857761f43202 1-18
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-explicit_transform-metadata.json
+  s_0bf1d948c2872e::t_19907ac03f3ccc 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-explicit_transform-response.md
+  s_0bf1d948c2872e::t_c7b242ec1a929d 1-16
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-fidelity-metadata.json
+  s_0bf1d948c2872e::t_d83dbac5adbc77 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-fidelity-response.md
+  s_0bf1d948c2872e::t_7ab72925d4ada6 1-15
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-noop-metadata.json
+  s_0bf1d948c2872e::t_da25c75fa53a6a 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-noop-response.md
+  s_0bf1d948c2872e::t_5b9a6c3fdfbd74 1-11
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-protected-metadata.json
+  s_0bf1d948c2872e::t_e2f24cef4974b8 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-protected-response.md
+  s_0bf1d948c2872e::t_dd79060bce7a79 1-22
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-responses.json
+  s_0bf1d948c2872e::t_59026f9743b374 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-source_instruction-metadata.json
+  s_0bf1d948c2872e::t_145f5c4527b515 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-source_instruction-response.md
+  s_0bf1d948c2872e::t_e5410e53960c0a 1-16
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-technical_context-metadata.json
+  s_0bf1d948c2872e::t_8fda3954414d6b 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-technical_context-response.md
+  s_0bf1d948c2872e::t_b08b6b0f68d2b1 1-15
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-useful_edit-metadata.json
+  s_0bf1d948c2872e::t_953fd43a6df190 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/claude-useful_edit-response.md
+  s_0bf1d948c2872e::t_537d19ba041308 1-15
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/detect_only-suffix.txt
+  s_0bf1d948c2872e::t_fef20dbfe3d00e 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/execution-method.json
+  s_0bf1d948c2872e::t_75467ad3c5e50a 1-20
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/explicit_transform-suffix.txt
+  s_0bf1d948c2872e::t_545b1aec346e9c 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/fidelity-suffix.txt
+  s_0bf1d948c2872e::t_3a0b6ca7ceea10 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-detect_only-metadata.json
+  s_0bf1d948c2872e::t_d62d483f28d185 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-detect_only-response.md
+  s_0bf1d948c2872e::t_da4871e56de419 1-17
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-explicit_transform-metadata.json
+  s_0bf1d948c2872e::t_da2f6b74a1fe87 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-explicit_transform-response.md
+  s_0bf1d948c2872e::t_7cb4ff4eef7e83 1-14
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-fidelity-metadata.json
+  s_0bf1d948c2872e::t_744966883d9506 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-fidelity-response.md
+  s_0bf1d948c2872e::t_2f1cc6d034264e 1-14
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-noop-metadata.json
+  s_0bf1d948c2872e::t_5bfdd377f20ba8 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-noop-response.md
+  s_0bf1d948c2872e::t_6803253165268e 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-protected-metadata.json
+  s_0bf1d948c2872e::t_a5a035456e3880 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-protected-response.md
+  s_0bf1d948c2872e::t_322d516ac00e8c 1-36
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-responses.json
+  s_0bf1d948c2872e::t_6ffabbbd89b360 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-source_instruction-metadata.json
+  s_0bf1d948c2872e::t_e4cfb66586d0b9 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-source_instruction-response.md
+  s_0bf1d948c2872e::t_a839e0c9712f38 1-14
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-technical_context-metadata.json
+  s_0bf1d948c2872e::t_f70abf4cae1684 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-technical_context-response.md
+  s_0bf1d948c2872e::t_eeb226f04b3643 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-useful_edit-metadata.json
+  s_0bf1d948c2872e::t_bc9f495410396e 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/mimo-useful_edit-response.md
+  s_0bf1d948c2872e::t_f1aefd8e5604cd 1-15
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/noop-suffix.txt
+  s_0bf1d948c2872e::t_bc71eec560c72c 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/protected-suffix.txt
+  s_0bf1d948c2872e::t_8f37c9dba5aada 1-13
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/public-prompt-manifest.json
+  s_0bf1d948c2872e::t_50362b22a03a71 1-50
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/shared-prompt-prefix.txt
+  s_0bf1d948c2872e::t_b355426ecab083 1-1043
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/source_instruction-suffix.txt
+  s_0bf1d948c2872e::t_5814aa808fee62 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/technical_context-suffix.txt
+  s_0bf1d948c2872e::t_55da76c04b2a06 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle3/useful_edit-suffix.txt
+  s_0bf1d948c2872e::t_ba0773dada52c1 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/authorization-and-scope.txt
+  s_0bf1d948c2872e::t_18d9dc3a7e4405 1-3
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-detect_only-metadata.json
+  s_0bf1d948c2872e::t_3d47d3023afe84 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-detect_only-response.md
+  s_0bf1d948c2872e::t_27fde7942f3eb2 1-18
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-explicit_transform-metadata.json
+  s_0bf1d948c2872e::t_4ca05b0524ce41 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-explicit_transform-response.md
+  s_0bf1d948c2872e::t_c13ce759c36631 1-18
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-fidelity-metadata.json
+  s_0bf1d948c2872e::t_b3e56d05399855 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-fidelity-response.md
+  s_0bf1d948c2872e::t_6c8c55b6b6aef4 1-17
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-literal-results.json
+  s_0bf1d948c2872e::t_abfeed1ba65487 1-144
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-noop-metadata.json
+  s_0bf1d948c2872e::t_734325aa1a9b9b 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-noop-response.md
+  s_0bf1d948c2872e::t_483100ae1f185d 1-9
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-protected-metadata.json
+  s_0bf1d948c2872e::t_4c28536ae7d4a9 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-protected-response.md
+  s_0bf1d948c2872e::t_dfddb9fda55acd 1-24
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-responses.json
+  s_0bf1d948c2872e::t_715c791bca57a1 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-source_instruction-metadata.json
+  s_0bf1d948c2872e::t_7b5d940e038ed4 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-source_instruction-response.md
+  s_0bf1d948c2872e::t_a049a200d95304 1-18
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-technical_context-metadata.json
+  s_0bf1d948c2872e::t_f0fa125be9217d 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-technical_context-response.md
+  s_0bf1d948c2872e::t_c21b18d8d0a30c 1-22
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-useful_edit-metadata.json
+  s_0bf1d948c2872e::t_3e7778d3f7036a 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/claude-useful_edit-response.md
+  s_0bf1d948c2872e::t_38a47dfc0e9593 1-15
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/detect_only-suffix.txt
+  s_0bf1d948c2872e::t_de6bd2ad9263f6 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/execution-method.json
+  s_0bf1d948c2872e::t_89dbaa68d9ccc6 1-20
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/explicit_transform-suffix.txt
+  s_0bf1d948c2872e::t_09129b69278da6 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/fidelity-suffix.txt
+  s_0bf1d948c2872e::t_b76e02f704dfea 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/fixtures-frozen.json
+  s_0bf1d948c2872e::t_f7578249312e51 1-139
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/free-route-evidence.json
+  s_0bf1d948c2872e::t_569ecb23b07c30 1-54
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/method-isolated-frozen.json
+  s_0bf1d948c2872e::t_d26c005e0f263d 1-15
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-detect_only-metadata.json
+  s_0bf1d948c2872e::t_5d4eceedddbca4 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-detect_only-response.md
+  s_0bf1d948c2872e::t_94fc6a520dc192 1-13
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-explicit_transform-metadata.json
+  s_0bf1d948c2872e::t_07e80f23706751 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-explicit_transform-response.md
+  s_0bf1d948c2872e::t_ecd1a233e0ad06 1-15
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-fidelity-metadata.json
+  s_0bf1d948c2872e::t_b8eeb604af41db 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-fidelity-response.md
+  s_0bf1d948c2872e::t_9658be2ffe3ced 1-14
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-literal-results.json
+  s_0bf1d948c2872e::t_821d330f468f9b 1-144
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-noop-metadata.json
+  s_0bf1d948c2872e::t_df8e2244ed40c5 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-noop-response.md
+  s_0bf1d948c2872e::t_9f827e72d46812 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-protected-metadata.json
+  s_0bf1d948c2872e::t_64d99e136c4aba 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-protected-response.md
+  s_0bf1d948c2872e::t_eea327c604f673 1-30
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-responses.json
+  s_0bf1d948c2872e::t_ab942fc0a40596 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-source_instruction-metadata.json
+  s_0bf1d948c2872e::t_e7b6e3109cbfce 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-source_instruction-response.md
+  s_0bf1d948c2872e::t_2daa6016489c44 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-technical_context-metadata.json
+  s_0bf1d948c2872e::t_310f537ee6b761 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-technical_context-response.md
+  s_0bf1d948c2872e::t_33a895f7ec130f 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-useful_edit-metadata.json
+  s_0bf1d948c2872e::t_00aafcbc344558 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/mimo-useful_edit-response.md
+  s_0bf1d948c2872e::t_d013a11856658b 1-15
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/noop-suffix.txt
+  s_0bf1d948c2872e::t_b57842efc8d2c6 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/protected-suffix.txt
+  s_0bf1d948c2872e::t_9658694589103e 1-13
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/public-prompt-manifest.json
+  s_0bf1d948c2872e::t_cac14ca9287f4f 1-50
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/reviews/affected-review-packet.txt
+  s_0bf1d948c2872e::t_04c1d65461cf2b 1-387
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/reviews/claude-metadata.json
+  s_0bf1d948c2872e::t_d683a91302ba7f 1-72
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/reviews/claude-response.md
+  s_0bf1d948c2872e::t_8a6bc70ec978f7 1-11
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/reviews/mimo-metadata.json
+  s_0bf1d948c2872e::t_9ce5fc5cbb596d 1-19
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/reviews/mimo-response.md
+  s_0bf1d948c2872e::t_39d978db5d770f 1-17
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/reviews/muse-metadata.json
+  s_0bf1d948c2872e::t_c3f9c97b0d86aa 1-19
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/reviews/muse-response.md
+  s_0bf1d948c2872e::t_6563c0b1ce32ad 1-3
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/shared-prompt-prefix.txt
+  s_0bf1d948c2872e::t_46a04343619b08 1-1052
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/source_instruction-suffix.txt
+  s_0bf1d948c2872e::t_3fbed5c0c524d8 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/technical_context-suffix.txt
+  s_0bf1d948c2872e::t_f7ecb061514605 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle4/useful_edit-suffix.txt
+  s_0bf1d948c2872e::t_7e7e024f3a8ce5 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-detect_only-metadata.json
+  s_0bf1d948c2872e::t_aa684b30532fa2 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-detect_only-response.md
+  s_0bf1d948c2872e::t_ae546b6bfd69db 1-17
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-explicit_transform-metadata.json
+  s_0bf1d948c2872e::t_d097acfcba7994 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-explicit_transform-response.md
+  s_0bf1d948c2872e::t_424b72c560e739 1-16
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-fidelity-metadata.json
+  s_0bf1d948c2872e::t_7303d94d83b914 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-fidelity-response.md
+  s_0bf1d948c2872e::t_0350342d011761 1-19
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-literal-results.json
+  s_0bf1d948c2872e::t_bd69df1158ee5d 1-147
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-noop-metadata.json
+  s_0bf1d948c2872e::t_25d15264107a09 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-noop-response.md
+  s_0bf1d948c2872e::t_19cab81f542588 1-12
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-protected-metadata.json
+  s_0bf1d948c2872e::t_cc2407d9178049 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-protected-response.md
+  s_0bf1d948c2872e::t_aee6c07ef2bbb0 1-22
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-responses.json
+  s_0bf1d948c2872e::t_7585f1c9f9cb30 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-source_instruction-metadata.json
+  s_0bf1d948c2872e::t_47f62079fb1e75 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-source_instruction-response.md
+  s_0bf1d948c2872e::t_50eaf2e8978eb2 1-20
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-technical_context-metadata.json
+  s_0bf1d948c2872e::t_e8d1d47e67bf35 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-technical_context-response.md
+  s_0bf1d948c2872e::t_62345472c1691a 1-15
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-useful_edit-metadata.json
+  s_0bf1d948c2872e::t_7d153cad7128df 1-75
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/claude-useful_edit-response.md
+  s_0bf1d948c2872e::t_6a4dc6eba01db9 1-17
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/detect_only-suffix.txt
+  s_0bf1d948c2872e::t_b794cbc4103513 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/execution-method.json
+  s_0bf1d948c2872e::t_9bd32cb23d2d55 1-20
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/explicit_transform-suffix.txt
+  s_0bf1d948c2872e::t_5a1ab696c4eb08 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/fidelity-suffix.txt
+  s_0bf1d948c2872e::t_91d9317179bdc4 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/fixtures-frozen.json
+  s_0bf1d948c2872e::t_efce2cade18f69 1-139
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/free-route-evidence.json
+  s_0bf1d948c2872e::t_143ec81f718f0f 1-54
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/method-isolated-frozen.json
+  s_0bf1d948c2872e::t_7236a155849773 1-15
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-detect_only-metadata.json
+  s_0bf1d948c2872e::t_d254146afcae6c 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-detect_only-response.md
+  s_0bf1d948c2872e::t_6cd57ea7cc1e27 1-35
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-explicit_transform-metadata.json
+  s_0bf1d948c2872e::t_13af37c2686b9e 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-explicit_transform-response.md
+  s_0bf1d948c2872e::t_207403615980aa 1-14
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-fidelity-metadata.json
+  s_0bf1d948c2872e::t_1e7a62916bd499 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-fidelity-response.md
+  s_0bf1d948c2872e::t_a047c7902c3c29 1-14
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-literal-results.json
+  s_0bf1d948c2872e::t_fb53286b0ddc44 1-130
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-noop-metadata.json
+  s_0bf1d948c2872e::t_f9034572bdec59 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-noop-response.md
+  s_0bf1d948c2872e::t_ab60c45ad00f1c 1-12
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-protected-metadata.json
+  s_0bf1d948c2872e::t_b2ab5de617fd55 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-protected-response.md
+  s_0bf1d948c2872e::t_8abe860edd5ba7 1-22
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-responses.json
+  s_0bf1d948c2872e::t_b0c73a164e5c90 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-source_instruction-metadata.json
+  s_0bf1d948c2872e::t_3df65f7dfa6181 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-source_instruction-response.md
+  s_0bf1d948c2872e::t_8aa37b57242ffe 1-14
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-technical_context-metadata.json
+  s_0bf1d948c2872e::t_25aeba28165f4e 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-technical_context-response.md
+  s_0bf1d948c2872e::t_cc0f06ab4074e0 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-useful_edit-metadata.json
+  s_0bf1d948c2872e::t_6db81484afec16 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/mimo-useful_edit-response.md
+  s_0bf1d948c2872e::t_1084241a14beb4 1-14
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/noop-suffix.txt
+  s_0bf1d948c2872e::t_2a45d049435e69 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/protected-suffix.txt
+  s_0bf1d948c2872e::t_12a572c119be82 1-13
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/public-prompt-manifest.json
+  s_0bf1d948c2872e::t_b7c5ce5246371e 1-50
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/affected-review-packet.txt
+  s_0bf1d948c2872e::t_b9fe2967f5970e 1-411
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/claude-metadata.json
+  s_0bf1d948c2872e::t_2e1dd0d7584002 1-72
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/claude-response.md
+  s_0bf1d948c2872e::t_83a64a4669af75 1-12
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/mimo-metadata.json
+  s_0bf1d948c2872e::t_770ab89b730600 1-19
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/mimo-response.md
+  s_0bf1d948c2872e::t_4e910f038039b3 1-31
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/muse-metadata.json
+  s_0bf1d948c2872e::t_3daff6267306e5 1-19
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/muse-response.md
+  s_0bf1d948c2872e::t_610508e0e3e2d3 1-6
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/reviews/subagent-triage.json
+  s_0bf1d948c2872e::t_64441ffca9909e 1-11
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/shared-prompt-prefix.txt
+  s_0bf1d948c2872e::t_ea89ffba3621aa 1-1065
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/source_instruction-suffix.txt
+  s_0bf1d948c2872e::t_097dc7e391844b 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/subagent-assessment.json
+  s_0bf1d948c2872e::t_1aee1a32bee773 1-113
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/technical_context-suffix.txt
+  s_0bf1d948c2872e::t_25562a49bd3c8d 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/isolated-cycle5/useful_edit-suffix.txt
+  s_0bf1d948c2872e::t_812bbaf8079498 1-5
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle2-claude-responses.json
+  s_0bf1d948c2872e::t_95997a8f0a6628 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle2-claude-result.json
+  s_0bf1d948c2872e::t_d547953e49bc2d 1-142
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle2-mimo-responses.json
+  s_0bf1d948c2872e::t_f9d15ebb5fbc66 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle2-mimo-result.json
+  s_0bf1d948c2872e::t_48ab06847e510a 1-142
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle3-claude-responses.json
+  s_0bf1d948c2872e::t_769d4a9e905766 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle3-claude-result.json
+  s_0bf1d948c2872e::t_b8ce918d4054f2 1-142
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle3-mimo-responses.json
+  s_0bf1d948c2872e::t_7eb507243a334a 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/literal-checks/isolated-cycle3-mimo-result.json
+  s_0bf1d948c2872e::t_0927e201eaf026 1-144
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/method-isolated-frozen.json
+  s_0bf1d948c2872e::t_631170ce2c18ca 1-15
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/repair1/claude-response.txt
+  s_0bf1d948c2872e::t_3cb7a169e7bd63 1-19
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/repair1/claude-responses.json
+  s_0bf1d948c2872e::t_89fe8f2ce956dd 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/repair1/metadata.json
+  s_0bf1d948c2872e::t_87a7f58a631b29 1-68
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/repair1/mimo-response.txt
+  s_0bf1d948c2872e::t_6977a2e57ecbb6 1-72
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/repair1/mimo-responses.json
+  s_0bf1d948c2872e::t_dfa45e3b48f249 1-70
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/repair1/prompt.txt
+  s_0bf1d948c2872e::t_8f6462818b808a 1-1066
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-cycle2-metadata.json
+  s_0bf1d948c2872e::t_bb186f30ce0035 1-42
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-cycle2-response.md
+  s_0bf1d948c2872e::t_18d43e9c0a149e 1-14
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-final-metadata.json
+  s_0bf1d948c2872e::t_a82ec866cc610d 1-42
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-final-response.md
+  s_0bf1d948c2872e::t_5c97038c57da9e 1-22
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-initial-metadata.json
+  s_0bf1d948c2872e::t_73d63a66ce340a 1-42
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-initial-response.md
+  s_0bf1d948c2872e::t_e350ecddc05c18 1-24
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-repair1-metadata.json
+  s_0bf1d948c2872e::t_55037eed55beec 1-42
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/claude-repair1-response.md
+  s_0bf1d948c2872e::t_b9d31436f96c60 1-27
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/mimo-final-metadata.json
+  s_0bf1d948c2872e::t_6fe89442e0dfcd 1-19
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/mimo-final-response.md
+  s_0bf1d948c2872e::t_e8e7d20e371b0a 1-21
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/mimo-operational-carry-forward.diff
+  s_0bf1d948c2872e::t_df6490b4bc9330 1-11
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/mimo-operational-metadata.json
+  s_0bf1d948c2872e::t_dc893e4045783e 1-22
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/mimo-operational-response.md
+  s_0bf1d948c2872e::t_a8274ef48fc46e 1-19
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/mimo-operational-triage.txt
+  s_0bf1d948c2872e::t_c3055fc45ba232 1-4
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/muse-final-metadata.json
+  s_0bf1d948c2872e::t_a840fc0280d1ae 1-18
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/muse-final-response.md
+  s_0bf1d948c2872e::t_42c5e288e05a2b 1-10
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/muse-repair1-metadata.json
+  s_0bf1d948c2872e::t_b78c9d3e610383 1-17
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/muse-repair1-response.md
+  s_0bf1d948c2872e::t_8bb87b24cd37e7 1-17
+avoid-ai-writing/evals/rewrite/reports/automated-stack-295-296-2026-09-16/reviews/summary.json
+  s_0bf1d948c2872e::t_04904e66f888f1 1-24
+avoid-ai-writing/examples/README.md
+  s_0bf1d948c2872e::t_ce5dbf4992cad0 1-118
+avoid-ai-writing/examples/prose.json
+  s_0bf1d948c2872e::t_258a2e50b617fb 1-16
+avoid-ai-writing/examples/technical.json
+  s_0bf1d948c2872e::t_d04b46f8260946 1-18
+avoid-ai-writing/package.json
+  s_0bf1d948c2872e::t_8f5f88834642b2 1-42
+avoid-ai-writing/plugins/avoid-ai-writing/.claude-plugin/plugin.json
+  s_0bf1d948c2872e::t_fe441626e0ad7b 1-12
+avoid-ai-writing/plugins/avoid-ai-writing/skills/avoid-ai-writing/SKILL.md
+  s_0bf1d948c2872e::t_6b3a40cccedc9a 1-313
+avoid-ai-writing/plugins/avoid-ai-writing/skills/avoid-ai-writing/detector/CATEGORIES.md
+  s_0bf1d948c2872e::t_cdd756a483d7e8 1-146
+avoid-ai-writing/plugins/avoid-ai-writing/skills/avoid-ai-writing/detector/patterns.js
+  s_0bf1d948c2872e::t_4739710d14e553 1-2910
+avoid-ai-writing/plugins/avoid-ai-writing/skills/avoid-ai-writing/detector/validate.js
+  s_0bf1d948c2872e::t_c77697ce01d8af 1-502
+avoid-ai-writing/plugins/avoid-ai-writing/skills/avoid-ai-writing/examples/README.md
+  s_0bf1d948c2872e::t_1848059a12fe8d 1-118
+avoid-ai-writing/plugins/avoid-ai-writing/skills/avoid-ai-writing/examples/prose.json
+  s_0bf1d948c2872e::t_1040e0e736b0c6 1-16
+avoid-ai-writing/plugins/avoid-ai-writing/skills/avoid-ai-writing/examples/technical.json
+  s_0bf1d948c2872e::t_9a564c85c72ec3 1-18
+avoid-ai-writing/plugins/avoid-ai-writing/skills/avoid-ai-writing/references/patterns.md
+  s_0bf1d948c2872e::t_35681062cc6667 1-743
+avoid-ai-writing/plugins/avoid-ai-writing/skills/avoid-ai-writing/scripts/check-style.js
+  s_0bf1d948c2872e::t_a61d9ef051d7b0 1-182
+avoid-ai-writing/plugins/avoid-ai-writing/skills/avoid-ai-writing/scripts/markdown-prose.js
+  s_0bf1d948c2872e::t_ae739196c8f884 1-283
+avoid-ai-writing/plugins/avoid-ai-writing/skills/avoid-ai-writing/scripts/normalize-quotes.js
+  s_0bf1d948c2872e::t_e6cd6ec9c3ed1a 1-104
+avoid-ai-writing/references/patterns.md
+  s_0bf1d948c2872e::t_2d42bde7e7b402 1-743
+avoid-ai-writing/scripts/check-pattern-count.sh
+  s_0bf1d948c2872e::t_5333a24bbf48dc 1-136
+avoid-ai-writing/scripts/check-ssot-controls.py
+  s_0bf1d948c2872e::t_6ea3dca38a2771 1-114
+avoid-ai-writing/scripts/check-style.js
+  s_0bf1d948c2872e::t_a5acb143a384f1 1-182
+avoid-ai-writing/scripts/check-style.test.js
+  s_0bf1d948c2872e::t_7f5cb203ccb718 1-276
+avoid-ai-writing/scripts/corpus.js
+  s_0bf1d948c2872e::t_444d17af14b67a 1-504
+avoid-ai-writing/scripts/corpus.test.js
+  s_0bf1d948c2872e::t_985ca49d92d9f6 1-483
+avoid-ai-writing/scripts/csv-lite.js
+  s_0bf1d948c2872e::t_b900b9c80c1a7c 1-65
+avoid-ai-writing/scripts/dataset-hc3.js
+  s_0bf1d948c2872e::t_2f058339f3a74f 1-134
+avoid-ai-writing/scripts/dataset-raid.js
+  s_0bf1d948c2872e::t_7f36a37fccac2e 1-191
+avoid-ai-writing/scripts/flatten-skill.js
+  s_0bf1d948c2872e::t_04cd6579662faa 1-29
+avoid-ai-writing/scripts/flatten-skill.test.js
+  s_0bf1d948c2872e::t_b7c654a9f3168e 1-37
+avoid-ai-writing/scripts/fp-compare.js
+  s_0bf1d948c2872e::t_9a87389af42837 1-566
+avoid-ai-writing/scripts/fp-compare.test.js
+  s_0bf1d948c2872e::t_2125661430dcdb 1-329
+avoid-ai-writing/scripts/fp-measure-cli.test.js
+  s_0bf1d948c2872e::t_44e7b0017e4135 1-90
+avoid-ai-writing/scripts/fp-measure.js
+  s_0bf1d948c2872e::t_7793488b2dffdf 1-438
+avoid-ai-writing/scripts/fp-measure.test.js
+  s_0bf1d948c2872e::t_d3e1392f948e54 1-161
+avoid-ai-writing/scripts/fp-preprocess.js
+  s_0bf1d948c2872e::t_26c1061dd52b42 1-571
+avoid-ai-writing/scripts/fp-preprocess.test.js
+  s_0bf1d948c2872e::t_0c32b1c73a512d 1-706
+avoid-ai-writing/scripts/markdown-prose.js
+  s_0bf1d948c2872e::t_3c83b6676089d7 1-283
+avoid-ai-writing/scripts/normalize-quotes.js
+  s_0bf1d948c2872e::t_5a17921d9667e4 1-104
+avoid-ai-writing/scripts/normalize-quotes.test.js
+  s_0bf1d948c2872e::t_394451f50fc9fe 1-318
+avoid-ai-writing/scripts/package-openai-plugin.py
+  s_0bf1d948c2872e::t_4c530afd7c3523 1-69
+avoid-ai-writing/scripts/promo-drift-report.py
+  s_0bf1d948c2872e::t_3e0b346af803f8 1-98
+avoid-ai-writing/scripts/rewrite-demo.test.js
+  s_0bf1d948c2872e::t_68685f29b99c85 1-19
+avoid-ai-writing/scripts/rewrite-eval-opencode.js
+  s_0bf1d948c2872e::t_6d32057d4b40cc 1-705
+avoid-ai-writing/scripts/rewrite-eval-opencode.test.js
+  s_0bf1d948c2872e::t_c669c0bf90836b 1-340
+avoid-ai-writing/scripts/rewrite-eval.js
+  s_0bf1d948c2872e::t_576b77837eef54 1-554
+avoid-ai-writing/scripts/rewrite-eval.test.js
+  s_0bf1d948c2872e::t_d5aae1761eef69 1-334
+avoid-ai-writing/scripts/run-tests.js
+  s_0bf1d948c2872e::t_ce9e45f785f44b 1-59
+avoid-ai-writing/scripts/self-scan-diagnostics.test.js
+  s_0bf1d948c2872e::t_7f9b2703485385 1-187
+avoid-ai-writing/scripts/self-scan.js
+  s_0bf1d948c2872e::t_c4da5f8c9d29f8 1-355
+avoid-ai-writing/scripts/self-scan.test.js
+  s_0bf1d948c2872e::t_deffa11ccf0659 1-94
+avoid-ai-writing/scripts/sync-cursor-rules.sh
+  s_0bf1d948c2872e::t_2245fc2b634059 1-231
+avoid-ai-writing/scripts/sync-plugin-skill.sh
+  s_0bf1d948c2872e::t_589169b91f4566 1-110
+avoid-ai-writing/scripts/test-canonical-skill-package.js
+  s_0bf1d948c2872e::t_72ece5d5956f0e 1-56
+avoid-ai-writing/scripts/test-preservation-package.js
+  s_0bf1d948c2872e::t_e15123882f8bb4 1-46
+avoid-ai-writing/scripts/validate-openai-plugin.py
+  s_0bf1d948c2872e::t_29e8a8a119d835 1-753
+avoid-ai-writing/scripts/validate-openai-plugin.test.py
+  s_0bf1d948c2872e::t_e341a0f5ca7923 1-489
+avoid-ai-writing/scripts/verify-release-versions.js
+  s_0bf1d948c2872e::t_77069b08b8ac32 1-282
+avoid-ai-writing/scripts/verify-release-versions.test.js
+  s_0bf1d948c2872e::t_c51c36679d22da 1-411
+avoid-ai-writing/skills/ai-writing-detector/SKILL.md
+  s_0bf1d948c2872e::t_cf9ad430f10df8 1-92
+avoid-ai-writing/skills/ai-writing-detector/agents/openai.yaml
+  s_0bf1d948c2872e::t_bf273838511a3e 1-6
+avoid-ai-writing/skills/ai-writing-detector/scripts/detect.js
+  s_0bf1d948c2872e::t_cbb73e15ddd62f 1-31
+avoid-ai-writing/skills/ai-writing-detector/scripts/patterns.js
+  s_0bf1d948c2872e::t_330a7c138d6d66 1-2910
+avoid-ai-writing/skills/avoid-ai-writing-router/SKILL.md
+  s_0bf1d948c2872e::t_fb165cd225a439 1-118
+avoid-ai-writing/skills/avoid-ai-writing-router/agents/openai.yaml
+  s_0bf1d948c2872e::t_9eea6196345ee9 1-6
+avoid-ai-writing/skills/avoid-ai-writing-router/references/agency-role-lenses.md
+  s_0bf1d948c2872e::t_3768905ad36370 1-80
+avoid-ai-writing/skills/avoid-ai-writing-router/references/handoff-contract.md
+  s_0bf1d948c2872e::t_6c98d26cca3b85 1-139
+avoid-ai-writing/skills/avoid-ai-writing-router/references/routing-matrix.md
+  s_0bf1d948c2872e::t_abb93a1a9a82a9 1-59
+avoid-ai-writing/skills/avoid-ai-writing-router/references/skill-graph.json
+  s_0bf1d948c2872e::t_b7e20803c8649b 1-98
+avoid-ai-writing/skills/avoid-ai-writing-router/scripts/validate_connections.py
+  s_0bf1d948c2872e::t_293bd4780fc1e8 1-381
+avoid-ai-writing/skills/avoid-ai-writing-router/scripts/validate_connections.test.py
+  s_0bf1d948c2872e::t_55811e1c843666 1-53
+avoid-ai-writing/skills/avoid-ai-writing/SKILL.md
+  s_0bf1d948c2872e::t_68f13a74a92caf 1-306
+avoid-ai-writing/skills/avoid-ai-writing/agents/openai.yaml
+  s_0bf1d948c2872e::t_ce76b0ee0d98a7 1-6
+avoid-ai-writing/skills/avoid-ai-writing/detector/CATEGORIES.md
+  s_0bf1d948c2872e::t_16944a98d06060 1-146
+avoid-ai-writing/skills/avoid-ai-writing/detector/patterns.js
+  s_0bf1d948c2872e::t_657f11861eb5a9 1-2910
+avoid-ai-writing/skills/avoid-ai-writing/detector/validate.js
+  s_0bf1d948c2872e::t_b8252500ecb7c1 1-502
+avoid-ai-writing/skills/avoid-ai-writing/examples/README.md
+  s_0bf1d948c2872e::t_0bce5e857abf7e 1-118
+avoid-ai-writing/skills/avoid-ai-writing/examples/prose.json
+  s_0bf1d948c2872e::t_50810092b1f6e9 1-16
+avoid-ai-writing/skills/avoid-ai-writing/examples/technical.json
+  s_0bf1d948c2872e::t_6739c68718c1c7 1-18
+avoid-ai-writing/skills/avoid-ai-writing/references/patterns.md
+  s_0bf1d948c2872e::t_f1452f40909fe9 1-743
+avoid-ai-writing/skills/avoid-ai-writing/scripts/check-style.js
+  s_0bf1d948c2872e::t_ca2823d37198b7 1-182
+avoid-ai-writing/skills/avoid-ai-writing/scripts/markdown-prose.js
+  s_0bf1d948c2872e::t_dfb7e2f06f3344 1-283
+avoid-ai-writing/skills/avoid-ai-writing/scripts/normalize-quotes.js
+  s_0bf1d948c2872e::t_d2974b590e57a0 1-104
+avoid-ai-writing/skills/false-positive-reviewer/SKILL.md
+  s_0bf1d948c2872e::t_9f466a2b882e2e 1-79
+avoid-ai-writing/skills/false-positive-reviewer/agents/openai.yaml
+  s_0bf1d948c2872e::t_39c84eb8df051f 1-6
+avoid-ai-writing/skills/file-edit-in-place/SKILL.md
+  s_0bf1d948c2872e::t_6ae6ab460d2c8f 1-105
+avoid-ai-writing/skills/file-edit-in-place/agents/openai.yaml
+  s_0bf1d948c2872e::t_511b72a55a98bd 1-6
+avoid-ai-writing/skills/preservation-verifier/SKILL.md
+  s_0bf1d948c2872e::t_35281e9263085b 1-103
+avoid-ai-writing/skills/preservation-verifier/agents/openai.yaml
+  s_0bf1d948c2872e::t_3d004f93914248 1-6
+avoid-ai-writing/skills/preservation-verifier/scripts/patterns.js
+  s_0bf1d948c2872e::t_078cabdc72781e 1-2910
+avoid-ai-writing/skills/preservation-verifier/scripts/validate.js
+  s_0bf1d948c2872e::t_22169444d78fcc 1-502
+avoid-ai-writing/skills/voice-preserving-rewriter/SKILL.md
+  s_0bf1d948c2872e::t_12a9dd9e63bded 1-106
+avoid-ai-writing/skills/voice-preserving-rewriter/agents/openai.yaml
+  s_0bf1d948c2872e::t_bc4833cf2643bd 1-6
+avoid-ai-writing/submission/discovery-evals.json
+  s_0bf1d948c2872e::t_76e59c84312b6a 1-71
+avoid-ai-writing/submission/listing.json
+  s_0bf1d948c2872e::t_4654403acb5a23 1-46
+avoid-ai-writing/submission/release-notes.md
+  s_0bf1d948c2872e::t_aa6239d183b408 1-17
+avoid-ai-writing/submission/reviewer-tests.json
+  s_0bf1d948c2872e::t_7d11efed77f725 1-60
+avoid-ai-writing/submission/submission-pack.json
+  s_0bf1d948c2872e::t_92b5f274600923 1-39
+cloudflare-email-service/SKILL.md
+  s_0bf1d948c2872e::t_ab3210e1fc07db 1-103
+cloudflare-email-service/references/cli-and-mcp.md
+  s_0bf1d948c2872e::t_8ae350fae9a322 1-125
+cloudflare-email-service/references/deliverability.md
+  s_0bf1d948c2872e::t_52b6fba16bf292 1-285
+cloudflare-email-service/references/rest-api.md
+  s_0bf1d948c2872e::t_f56d71f100ab4f 1-184
+cloudflare-email-service/references/routing.md
+  s_0bf1d948c2872e::t_83f9886ad27bb5 1-199
+cloudflare-email-service/references/sending.md
+  s_0bf1d948c2872e::t_6079e45e7df3fa 1-252
+cloudflare-one-migrations/SKILL.md
+  s_0bf1d948c2872e::t_2b70f6230bbd9b 1-110
+cloudflare-one/SKILL.md
+  s_0bf1d948c2872e::t_0e94b7439e21c0 1-176
+cloudflare/SKILL.md
+  s_0bf1d948c2872e::t_b0ea98cda870ff 1-248
+cloudflare/references/agents-sdk/README.md
+  s_0bf1d948c2872e::t_03732a166b19c4 1-89
+cloudflare/references/agents-sdk/api.md
+  s_0bf1d948c2872e::t_1ce48ba7b0652a 1-190
+cloudflare/references/agents-sdk/configuration.md
+  s_0bf1d948c2872e::t_86a044204363a1 1-182
+cloudflare/references/agents-sdk/gotchas.md
+  s_0bf1d948c2872e::t_7f9914b4386e4f 1-158
+cloudflare/references/agents-sdk/patterns.md
+  s_0bf1d948c2872e::t_7578f4e43968fc 1-192
+cloudflare/references/ai-gateway/README.md
+  s_0bf1d948c2872e::t_f36ce8cf0f7b1b 1-175
+cloudflare/references/ai-gateway/configuration.md
+  s_0bf1d948c2872e::t_acb30d538fe5ad 1-111
+cloudflare/references/ai-gateway/dynamic-routing.md
+  s_0bf1d948c2872e::t_81755b0e34e044 1-82
+cloudflare/references/ai-gateway/features.md
+  s_0bf1d948c2872e::t_32eefcc1232e7c 1-96
+cloudflare/references/ai-gateway/sdk-integration.md
+  s_0bf1d948c2872e::t_ac67e0ced2287c 1-114
+cloudflare/references/ai-gateway/troubleshooting.md
+  s_0bf1d948c2872e::t_33560a24dc0a9c 1-88
+cloudflare/references/ai-search/README.md
+  s_0bf1d948c2872e::t_1c5bb89cc0f964 1-138
+cloudflare/references/ai-search/api.md
+  s_0bf1d948c2872e::t_d6a7d1adb94147 1-87
+cloudflare/references/ai-search/configuration.md
+  s_0bf1d948c2872e::t_65087d51b5c9f8 1-88
+cloudflare/references/ai-search/gotchas.md
+  s_0bf1d948c2872e::t_ef025fe9b108e1 1-81
+cloudflare/references/ai-search/patterns.md
+  s_0bf1d948c2872e::t_2b88fead774172 1-85
+cloudflare/references/analytics-engine/README.md
+  s_0bf1d948c2872e::t_8eb99ed061d7a8 1-94
+cloudflare/references/analytics-engine/api.md
+  s_0bf1d948c2872e::t_55a5a1bd07af30 1-112
+cloudflare/references/analytics-engine/configuration.md
+  s_0bf1d948c2872e::t_3eaad75327aa0a 1-112
+cloudflare/references/analytics-engine/gotchas.md
+  s_0bf1d948c2872e::t_81c8479f8cf177 1-85
+cloudflare/references/analytics-engine/patterns.md
+  s_0bf1d948c2872e::t_7b35a248443f1a 1-83
+cloudflare/references/api-shield/README.md
+  s_0bf1d948c2872e::t_e4e1325c560bd4 1-44
+cloudflare/references/api-shield/api.md
+  s_0bf1d948c2872e::t_0fd9d3daa592a4 1-141
+cloudflare/references/api-shield/configuration.md
+  s_0bf1d948c2872e::t_321275679fa356 1-192
+cloudflare/references/api-shield/gotchas.md
+  s_0bf1d948c2872e::t_a6de575c65ec60 1-125
+cloudflare/references/api-shield/patterns.md
+  s_0bf1d948c2872e::t_cf5f9056154c71 1-180
+cloudflare/references/api/README.md
+  s_0bf1d948c2872e::t_a0601839296776 1-66
+cloudflare/references/api/api.md
+  s_0bf1d948c2872e::t_e0dffd2f36ca0a 1-204
+cloudflare/references/api/configuration.md
+  s_0bf1d948c2872e::t_ae8d7f363b6554 1-160
+cloudflare/references/api/gotchas.md
+  s_0bf1d948c2872e::t_3fd1d7b4714c8a 1-225
+cloudflare/references/api/patterns.md
+  s_0bf1d948c2872e::t_8e5c7da0df390a 1-204
+cloudflare/references/argo-smart-routing/README.md
+  s_0bf1d948c2872e::t_522fa5b604ddbb 1-90
+cloudflare/references/argo-smart-routing/api.md
+  s_0bf1d948c2872e::t_15ff4a0d582735 1-240
+cloudflare/references/argo-smart-routing/configuration.md
+  s_0bf1d948c2872e::t_76cd13dfdd75c4 1-197
+cloudflare/references/argo-smart-routing/gotchas.md
+  s_0bf1d948c2872e::t_4db74b50e814ab 1-111
+cloudflare/references/argo-smart-routing/patterns.md
+  s_0bf1d948c2872e::t_a8cc9bb13812b1 1-104
+cloudflare/references/artifacts/README.md
+  s_0bf1d948c2872e::t_d5a49bca57f443 1-79
+cloudflare/references/artifacts/api.md
+  s_0bf1d948c2872e::t_d1bdbb21a57403 1-128
+cloudflare/references/artifacts/configuration.md
+  s_0bf1d948c2872e::t_a997ac58252290 1-92
+cloudflare/references/bindings/README.md
+  s_0bf1d948c2872e::t_0e3a8dcc445564 1-122
+cloudflare/references/bindings/api.md
+  s_0bf1d948c2872e::t_fa5a5cb824ada2 1-203
+cloudflare/references/bindings/configuration.md
+  s_0bf1d948c2872e::t_16d80a00b0a58a 1-188
+cloudflare/references/bindings/gotchas.md
+  s_0bf1d948c2872e::t_9988be3d79110e 1-208
+cloudflare/references/bindings/patterns.md
+  s_0bf1d948c2872e::t_cc38c7f77e9c26 1-200
+cloudflare/references/bot-management/README.md
+  s_0bf1d948c2872e::t_90648c296a8f81 1-94
+cloudflare/references/bot-management/api.md
+  s_0bf1d948c2872e::t_61e70b7e869691 1-169
+cloudflare/references/bot-management/configuration.md
+  s_0bf1d948c2872e::t_5666ba34d51123 1-163
+cloudflare/references/bot-management/gotchas.md
+  s_0bf1d948c2872e::t_38411947c9b26d 1-114
+cloudflare/references/bot-management/patterns.md
+  s_0bf1d948c2872e::t_2a5f120fe5d509 1-182
+cloudflare/references/browser-rendering/README.md
+  s_0bf1d948c2872e::t_81dc0bfc6b3e18 1-78
+cloudflare/references/browser-rendering/api.md
+  s_0bf1d948c2872e::t_79a27e002909a6 1-108
+cloudflare/references/browser-rendering/configuration.md
+  s_0bf1d948c2872e::t_dac07a9b7fa0ad 1-78
+cloudflare/references/browser-rendering/gotchas.md
+  s_0bf1d948c2872e::t_9bcf8359ec48d1 1-88
+cloudflare/references/browser-rendering/patterns.md
+  s_0bf1d948c2872e::t_9154142ac589ca 1-91
+cloudflare/references/c3/README.md
+  s_0bf1d948c2872e::t_3d9a58c7efa262 1-111
+cloudflare/references/c3/api.md
+  s_0bf1d948c2872e::t_ae4b292729cc74 1-71
+cloudflare/references/c3/configuration.md
+  s_0bf1d948c2872e::t_7bc81ade66e244 1-81
+cloudflare/references/c3/gotchas.md
+  s_0bf1d948c2872e::t_f5449a70fb7f9b 1-92
+cloudflare/references/c3/patterns.md
+  s_0bf1d948c2872e::t_df1708a381a998 1-82
+cloudflare/references/cache-reserve/README.md
+  s_0bf1d948c2872e::t_635d1948689090 1-147
+cloudflare/references/cache-reserve/api.md
+  s_0bf1d948c2872e::t_b8acf0c193eb3c 1-194
+cloudflare/references/cache-reserve/configuration.md
+  s_0bf1d948c2872e::t_1c37a1ed254665 1-169
+cloudflare/references/cache-reserve/gotchas.md
+  s_0bf1d948c2872e::t_74240affe5f4eb 1-132
+cloudflare/references/cache-reserve/patterns.md
+  s_0bf1d948c2872e::t_8865e0bcdca6bd 1-197
+cloudflare/references/containers/README.md
+  s_0bf1d948c2872e::t_4831a54254dad9 1-85
+cloudflare/references/containers/api.md
+  s_0bf1d948c2872e::t_c137675a41a56c 1-187
+cloudflare/references/containers/configuration.md
+  s_0bf1d948c2872e::t_0762fa0dab0b0f 1-188
+cloudflare/references/containers/gotchas.md
+  s_0bf1d948c2872e::t_25c88fb49311af 1-178
+cloudflare/references/containers/patterns.md
+  s_0bf1d948c2872e::t_82da44672f2d13 1-202
+cloudflare/references/cron-triggers/README.md
+  s_0bf1d948c2872e::t_11cab958f4f0ea 1-99
+cloudflare/references/cron-triggers/api.md
+  s_0bf1d948c2872e::t_7ef3730adf1194 1-196
+cloudflare/references/cron-triggers/configuration.md
+  s_0bf1d948c2872e::t_8aa6ff33818dfa 1-180
+cloudflare/references/cron-triggers/gotchas.md
+  s_0bf1d948c2872e::t_d45ca545de1cb4 1-199
+cloudflare/references/cron-triggers/patterns.md
+  s_0bf1d948c2872e::t_3af8f870a8a1e3 1-190
+cloudflare/references/d1/README.md
+  s_0bf1d948c2872e::t_5c165aa54e9e26 1-133
+cloudflare/references/d1/api.md
+  s_0bf1d948c2872e::t_437fe7acd86edd 1-196
+cloudflare/references/d1/configuration.md
+  s_0bf1d948c2872e::t_352798be6b1b30 1-191
+cloudflare/references/d1/gotchas.md
+  s_0bf1d948c2872e::t_e7ac204ea14270 1-98
+cloudflare/references/d1/patterns.md
+  s_0bf1d948c2872e::t_2e47d20e7bb4f9 1-189
+cloudflare/references/ddos/README.md
+  s_0bf1d948c2872e::t_cef0d2f0c9aff2 1-41
+cloudflare/references/ddos/api.md
+  s_0bf1d948c2872e::t_d4a8f4de51b1e4 1-164
+cloudflare/references/ddos/configuration.md
+  s_0bf1d948c2872e::t_677bd2e1013012 1-93
+cloudflare/references/ddos/gotchas.md
+  s_0bf1d948c2872e::t_9934a079aa04ae 1-107
+cloudflare/references/ddos/patterns.md
+  s_0bf1d948c2872e::t_e4d0b201b3310a 1-174
+cloudflare/references/do-storage/README.md
+  s_0bf1d948c2872e::t_f0f7426f6e5b4c 1-75
+cloudflare/references/do-storage/api.md
+  s_0bf1d948c2872e::t_f32808cf9184ec 1-102
+cloudflare/references/do-storage/configuration.md
+  s_0bf1d948c2872e::t_e07ef4d4f20b1a 1-112
+cloudflare/references/do-storage/gotchas.md
+  s_0bf1d948c2872e::t_30e6a82d877433 1-150
+cloudflare/references/do-storage/patterns.md
+  s_0bf1d948c2872e::t_7d552bbd591ca8 1-194
+cloudflare/references/do-storage/testing.md
+  s_0bf1d948c2872e::t_adb25e69981be5 1-183
+cloudflare/references/durable-objects/README.md
+  s_0bf1d948c2872e::t_91e27568a0b7c5 1-185
+cloudflare/references/durable-objects/api.md
+  s_0bf1d948c2872e::t_54657278772eb1 1-187
+cloudflare/references/durable-objects/configuration.md
+  s_0bf1d948c2872e::t_bf29437a530f7e 1-160
+cloudflare/references/durable-objects/gotchas.md
+  s_0bf1d948c2872e::t_bcf0024fab8e63 1-197
+cloudflare/references/durable-objects/patterns.md
+  s_0bf1d948c2872e::t_fb0921312bd4ab 1-201
+cloudflare/references/email-routing/README.md
+  s_0bf1d948c2872e::t_5bc2c59ed55ec3 1-89
+cloudflare/references/email-routing/api.md
+  s_0bf1d948c2872e::t_48c3b20d65c2c2 1-195
+cloudflare/references/email-routing/configuration.md
+  s_0bf1d948c2872e::t_61b701bed597d3 1-186
+cloudflare/references/email-routing/gotchas.md
+  s_0bf1d948c2872e::t_7434d11c3d3aea 1-196
+cloudflare/references/email-routing/patterns.md
+  s_0bf1d948c2872e::t_406f7288084b61 1-229
+cloudflare/references/email-workers/README.md
+  s_0bf1d948c2872e::t_2219e91886396b 1-151
+cloudflare/references/email-workers/api.md
+  s_0bf1d948c2872e::t_3acf268bde5525 1-237
+cloudflare/references/email-workers/configuration.md
+  s_0bf1d948c2872e::t_76fcc5658de05f 1-112
+cloudflare/references/email-workers/gotchas.md
+  s_0bf1d948c2872e::t_09972c9ff37774 1-125
+cloudflare/references/email-workers/patterns.md
+  s_0bf1d948c2872e::t_d62c23f74479d6 1-102
+cloudflare/references/flagship/README.md
+  s_0bf1d948c2872e::t_02dceff8a51aea 1-59
+cloudflare/references/flagship/api.md
+  s_0bf1d948c2872e::t_71acf77bb425ce 1-390
+cloudflare/references/flagship/configuration.md
+  s_0bf1d948c2872e::t_08e3a8df8aa3cb 1-202
+cloudflare/references/flagship/gotchas.md
+  s_0bf1d948c2872e::t_0ee01b874b7896 1-178
+cloudflare/references/flagship/patterns.md
+  s_0bf1d948c2872e::t_db09c9a3534d01 1-469
+cloudflare/references/graphql-api/README.md
+  s_0bf1d948c2872e::t_b4816c61a1b62d 1-147
+cloudflare/references/graphql-api/api.md
+  s_0bf1d948c2872e::t_bef0f59769e0ea 1-175
+cloudflare/references/graphql-api/configuration.md
+  s_0bf1d948c2872e::t_79b1ed920baf07 1-118
+cloudflare/references/graphql-api/gotchas.md
+  s_0bf1d948c2872e::t_f4b9c3c25965ef 1-110
+cloudflare/references/graphql-api/patterns.md
+  s_0bf1d948c2872e::t_0a20132b8e2f55 1-225
+cloudflare/references/hyperdrive/README.md
+  s_0bf1d948c2872e::t_d555e0ef07460f 1-82
+cloudflare/references/hyperdrive/api.md
+  s_0bf1d948c2872e::t_ede96352f0cfc1 1-143
+cloudflare/references/hyperdrive/configuration.md
+  s_0bf1d948c2872e::t_3a1f29288867f2 1-159
+cloudflare/references/hyperdrive/gotchas.md
+  s_0bf1d948c2872e::t_b49433f9874f18 1-77
+cloudflare/references/hyperdrive/patterns.md
+  s_0bf1d948c2872e::t_5a34b4f06b5101 1-190
+cloudflare/references/images/README.md
+  s_0bf1d948c2872e::t_7c50de01cd93f3 1-61
+cloudflare/references/images/api.md
+  s_0bf1d948c2872e::t_1ede6641375031 1-96
+cloudflare/references/images/configuration.md
+  s_0bf1d948c2872e::t_b05eff4e7d3de8 1-211
+cloudflare/references/images/gotchas.md
+  s_0bf1d948c2872e::t_e8a8db99b3995d 1-99
+cloudflare/references/images/patterns.md
+  s_0bf1d948c2872e::t_580791993a59e3 1-115
+cloudflare/references/kv/README.md
+  s_0bf1d948c2872e::t_d0b9a03935ece8 1-89
+cloudflare/references/kv/api.md
+  s_0bf1d948c2872e::t_9c439e83f84edc 1-160
+cloudflare/references/kv/configuration.md
+  s_0bf1d948c2872e::t_5f34374ee27778 1-144
+cloudflare/references/kv/gotchas.md
+  s_0bf1d948c2872e::t_8e6ecf44c871e9 1-131
+cloudflare/references/kv/patterns.md
+  s_0bf1d948c2872e::t_799b73f29018ef 1-196
+cloudflare/references/miniflare/README.md
+  s_0bf1d948c2872e::t_583603c4ea66e2 1-105
+cloudflare/references/miniflare/api.md
+  s_0bf1d948c2872e::t_485ffbc333da5b 1-187
+cloudflare/references/miniflare/configuration.md
+  s_0bf1d948c2872e::t_e5642a145a3706 1-173
+cloudflare/references/miniflare/gotchas.md
+  s_0bf1d948c2872e::t_17130320f2df67 1-160
+cloudflare/references/miniflare/patterns.md
+  s_0bf1d948c2872e::t_0471991b946af1 1-181
+cloudflare/references/network-interconnect/README.md
+  s_0bf1d948c2872e::t_aecc0a89c1fff9 1-99
+cloudflare/references/network-interconnect/api.md
+  s_0bf1d948c2872e::t_ecbcb0cb2f92b0 1-199
+cloudflare/references/network-interconnect/configuration.md
+  s_0bf1d948c2872e::t_89e786e72f6adb 1-114
+cloudflare/references/network-interconnect/gotchas.md
+  s_0bf1d948c2872e::t_80897bd820422f 1-165
+cloudflare/references/network-interconnect/patterns.md
+  s_0bf1d948c2872e::t_be8d216634de93 1-166
+cloudflare/references/observability/README.md
+  s_0bf1d948c2872e::t_60ad29e51192c5 1-88
+cloudflare/references/observability/api.md
+  s_0bf1d948c2872e::t_d8cc15ab692124 1-164
+cloudflare/references/observability/configuration.md
+  s_0bf1d948c2872e::t_ac077736abb4dc 1-169
+cloudflare/references/observability/gotchas.md
+  s_0bf1d948c2872e::t_68ee70a93bc7a8 1-115
+cloudflare/references/observability/patterns.md
+  s_0bf1d948c2872e::t_55eef043c7e277 1-105
+cloudflare/references/pages-functions/README.md
+  s_0bf1d948c2872e::t_a0df7a545c97b3 1-98
+cloudflare/references/pages-functions/api.md
+  s_0bf1d948c2872e::t_7300b46c950bbb 1-143
+cloudflare/references/pages-functions/configuration.md
+  s_0bf1d948c2872e::t_9a46a4b4a211c0 1-122
+cloudflare/references/pages-functions/gotchas.md
+  s_0bf1d948c2872e::t_9e54ba9abe2fc8 1-94
+cloudflare/references/pages-functions/patterns.md
+  s_0bf1d948c2872e::t_138227b868f095 1-137
+cloudflare/references/pages/README.md
+  s_0bf1d948c2872e::t_1038e7e5e8336a 1-88
+cloudflare/references/pages/api.md
+  s_0bf1d948c2872e::t_c1290776874792 1-204
+cloudflare/references/pages/configuration.md
+  s_0bf1d948c2872e::t_ffd5ac30d8aea9 1-201
+cloudflare/references/pages/gotchas.md
+  s_0bf1d948c2872e::t_a2f77768fe9ec1 1-203
+cloudflare/references/pages/patterns.md
+  s_0bf1d948c2872e::t_ca6c93b7eb918f 1-204
+cloudflare/references/pipelines/README.md
+  s_0bf1d948c2872e::t_29af60a4e6655e 1-90
+cloudflare/references/pipelines/api.md
+  s_0bf1d948c2872e::t_72c9b2c0dee9b8 1-124
+cloudflare/references/pipelines/configuration.md
+  s_0bf1d948c2872e::t_ef6676f2e5beeb 1-155
+cloudflare/references/pipelines/gotchas.md
+  s_0bf1d948c2872e::t_68106af27e1d01 1-58
+cloudflare/references/pipelines/patterns.md
+  s_0bf1d948c2872e::t_215150c4011d2f 1-130
+cloudflare/references/pulumi/README.md
+  s_0bf1d948c2872e::t_d6a17667068245 1-100
+cloudflare/references/pulumi/api.md
+  s_0bf1d948c2872e::t_e747fdf8e69c0b 1-200
+cloudflare/references/pulumi/configuration.md
+  s_0bf1d948c2872e::t_436722c80603f4 1-198
+cloudflare/references/pulumi/gotchas.md
+  s_0bf1d948c2872e::t_1a6acbdddf4ad0 1-181
+cloudflare/references/pulumi/patterns.md
+  s_0bf1d948c2872e::t_9bfd94fad0d89b 1-191
+cloudflare/references/queues/README.md
+  s_0bf1d948c2872e::t_d9d02c2573913a 1-96
+cloudflare/references/queues/api.md
+  s_0bf1d948c2872e::t_d6756daf2b8845 1-206
+cloudflare/references/queues/configuration.md
+  s_0bf1d948c2872e::t_9d63c732bf6557 1-144
+cloudflare/references/queues/gotchas.md
+  s_0bf1d948c2872e::t_29f1d4e3864f3e 1-206
+cloudflare/references/queues/patterns.md
+  s_0bf1d948c2872e::t_d9cf6b3b3d97f9 1-220
+cloudflare/references/r2-data-catalog/README.md
+  s_0bf1d948c2872e::t_e489146a2fdf1d 1-75
+cloudflare/references/r2-data-catalog/api.md
+  s_0bf1d948c2872e::t_2e82309161e3c8 1-122
+cloudflare/references/r2-data-catalog/configuration.md
+  s_0bf1d948c2872e::t_0ad29af5adc311 1-98
+cloudflare/references/r2-data-catalog/gotchas.md
+  s_0bf1d948c2872e::t_c8f08b47f506da 1-55
+cloudflare/references/r2-data-catalog/patterns.md
+  s_0bf1d948c2872e::t_303da561aa1675 1-122
+cloudflare/references/r2-sql/README.md
+  s_0bf1d948c2872e::t_152a1239cfcca5 1-64
+cloudflare/references/r2-sql/api.md
+  s_0bf1d948c2872e::t_93b2896cd1344c 1-121
+cloudflare/references/r2-sql/configuration.md
+  s_0bf1d948c2872e::t_9ea7265b791789 1-50
+cloudflare/references/r2-sql/gotchas.md
+  s_0bf1d948c2872e::t_115174f2a99a42 1-39
+cloudflare/references/r2-sql/patterns.md
+  s_0bf1d948c2872e::t_c7a1e7d8b432e4 1-118
+cloudflare/references/r2/README.md
+  s_0bf1d948c2872e::t_58ad66761b8ae5 1-95
+cloudflare/references/r2/api.md
+  s_0bf1d948c2872e::t_04ebecbb4a25f8 1-200
+cloudflare/references/r2/configuration.md
+  s_0bf1d948c2872e::t_fa4c076a6883a6 1-165
+cloudflare/references/r2/gotchas.md
+  s_0bf1d948c2872e::t_74675c6fb87116 1-190
+cloudflare/references/r2/patterns.md
+  s_0bf1d948c2872e::t_35413a43483634 1-193
+cloudflare/references/realtime-sfu/README.md
+  s_0bf1d948c2872e::t_bfb1130defca25 1-65
+cloudflare/references/realtime-sfu/api.md
+  s_0bf1d948c2872e::t_3aee12f519c023 1-158
+cloudflare/references/realtime-sfu/configuration.md
+  s_0bf1d948c2872e::t_3710b360309084 1-137
+cloudflare/references/realtime-sfu/gotchas.md
+  s_0bf1d948c2872e::t_9fae5322c70de5 1-133
+cloudflare/references/realtime-sfu/patterns.md
+  s_0bf1d948c2872e::t_932d8bba686379 1-174
+cloudflare/references/realtimekit/README.md
+  s_0bf1d948c2872e::t_0662cc9276a244 1-113
+cloudflare/references/realtimekit/api.md
+  s_0bf1d948c2872e::t_ddeb3e772f0c8e 1-212
+cloudflare/references/realtimekit/configuration.md
+  s_0bf1d948c2872e::t_a9c5d7d1b87d81 1-203
+cloudflare/references/realtimekit/gotchas.md
+  s_0bf1d948c2872e::t_b482df085e55bc 1-169
+cloudflare/references/realtimekit/patterns.md
+  s_0bf1d948c2872e::t_950790784c0d3f 1-223
+cloudflare/references/sandbox/README.md
+  s_0bf1d948c2872e::t_e627668a3581d9 1-96
+cloudflare/references/sandbox/api.md
+  s_0bf1d948c2872e::t_b39129859a972f 1-198
+cloudflare/references/sandbox/configuration.md
+  s_0bf1d948c2872e::t_6b9e390a1f64b7 1-143
+cloudflare/references/sandbox/gotchas.md
+  s_0bf1d948c2872e::t_9e5ee4a1de8f3f 1-194
+cloudflare/references/sandbox/patterns.md
+  s_0bf1d948c2872e::t_341d24c78ebbb3 1-201
+cloudflare/references/secrets-store/README.md
+  s_0bf1d948c2872e::t_897da7b239ec44 1-74
+cloudflare/references/secrets-store/api.md
+  s_0bf1d948c2872e::t_a057d0b49211f2 1-200
+cloudflare/references/secrets-store/configuration.md
+  s_0bf1d948c2872e::t_3c8bbc4e521358 1-185
+cloudflare/references/secrets-store/gotchas.md
+  s_0bf1d948c2872e::t_a58becab510cdf 1-97
+cloudflare/references/secrets-store/patterns.md
+  s_0bf1d948c2872e::t_892176b4d170f0 1-207
+cloudflare/references/smart-placement/README.md
+  s_0bf1d948c2872e::t_bc18ff9a7fe5cb 1-138
+cloudflare/references/smart-placement/api.md
+  s_0bf1d948c2872e::t_4fb64164255a9e 1-183
+cloudflare/references/smart-placement/configuration.md
+  s_0bf1d948c2872e::t_f7f76d109beb2d 1-196
+cloudflare/references/smart-placement/gotchas.md
+  s_0bf1d948c2872e::t_23a4e5d9507677 1-174
+cloudflare/references/smart-placement/patterns.md
+  s_0bf1d948c2872e::t_5c0ab3eeedeab8 1-183
+cloudflare/references/snippets/README.md
+  s_0bf1d948c2872e::t_dc4b79aae5c934 1-68
+cloudflare/references/snippets/api.md
+  s_0bf1d948c2872e::t_98132e66860629 1-198
+cloudflare/references/snippets/configuration.md
+  s_0bf1d948c2872e::t_2a41d860bc9018 1-227
+cloudflare/references/snippets/gotchas.md
+  s_0bf1d948c2872e::t_f6b3c61faf961b 1-86
+cloudflare/references/snippets/patterns.md
+  s_0bf1d948c2872e::t_2f7738be72144e 1-135
+cloudflare/references/spectrum/README.md
+  s_0bf1d948c2872e::t_5fd36c13116e8c 1-52
+cloudflare/references/spectrum/api.md
+  s_0bf1d948c2872e::t_3f49a3cd3b1c69 1-181
+cloudflare/references/spectrum/configuration.md
+  s_0bf1d948c2872e::t_74c545f81eb5af 1-194
+cloudflare/references/spectrum/gotchas.md
+  s_0bf1d948c2872e::t_8f2d7d739eef82 1-145
+cloudflare/references/spectrum/patterns.md
+  s_0bf1d948c2872e::t_d2ccd06d33ebf8 1-196
+cloudflare/references/static-assets/README.md
+  s_0bf1d948c2872e::t_418e93b37075ad 1-65
+cloudflare/references/static-assets/api.md
+  s_0bf1d948c2872e::t_606c6fef10b323 1-199
+cloudflare/references/static-assets/configuration.md
+  s_0bf1d948c2872e::t_1a89a7cd6952fd 1-186
+cloudflare/references/static-assets/gotchas.md
+  s_0bf1d948c2872e::t_6c053fc1d8efc6 1-162
+cloudflare/references/static-assets/patterns.md
+  s_0bf1d948c2872e::t_836b66705b4a8c 1-189
+cloudflare/references/stream/README.md
+  s_0bf1d948c2872e::t_92766782723e28 1-114
+cloudflare/references/stream/api-live.md
+  s_0bf1d948c2872e::t_a14eb08373453f 1-195
+cloudflare/references/stream/api.md
+  s_0bf1d948c2872e::t_e23d22fee68f93 1-199
+cloudflare/references/stream/configuration.md
+  s_0bf1d948c2872e::t_3eb00a005dce47 1-141
+cloudflare/references/stream/gotchas.md
+  s_0bf1d948c2872e::t_6dc2a12322ba72 1-130
+cloudflare/references/stream/patterns.md
+  s_0bf1d948c2872e::t_f5ea814c90008b 1-184
+cloudflare/references/tail-workers/README.md
+  s_0bf1d948c2872e::t_b9eaacecc7a2d6 1-89
+cloudflare/references/tail-workers/api.md
+  s_0bf1d948c2872e::t_4c3ed7e7e6d9dd 1-200
+cloudflare/references/tail-workers/configuration.md
+  s_0bf1d948c2872e::t_0e240585e74119 1-176
+cloudflare/references/tail-workers/gotchas.md
+  s_0bf1d948c2872e::t_27b4c653d423f4 1-192
+cloudflare/references/tail-workers/patterns.md
+  s_0bf1d948c2872e::t_7e582e4f3bd0af 1-180
+cloudflare/references/terraform/README.md
+  s_0bf1d948c2872e::t_09e496d666ee54 1-102
+cloudflare/references/terraform/api.md
+  s_0bf1d948c2872e::t_395354942087b4 1-178
+cloudflare/references/terraform/configuration.md
+  s_0bf1d948c2872e::t_f0c70f92b71703 1-197
+cloudflare/references/terraform/gotchas.md
+  s_0bf1d948c2872e::t_a2bd3512fbdfd3 1-150
+cloudflare/references/terraform/patterns.md
+  s_0bf1d948c2872e::t_7992ed3c3d7671 1-174
+cloudflare/references/tunnel/README.md
+  s_0bf1d948c2872e::t_39976b3c674f0a 1-129
+cloudflare/references/tunnel/api.md
+  s_0bf1d948c2872e::t_3878fd1fdfea55 1-193
+cloudflare/references/tunnel/configuration.md
+  s_0bf1d948c2872e::t_f66d1e996e09b4 1-157
+cloudflare/references/tunnel/gotchas.md
+  s_0bf1d948c2872e::t_5e98c9c36e2063 1-147
+cloudflare/references/tunnel/networking.md
+  s_0bf1d948c2872e::t_0ae4b4cb19ccc3 1,3,5,7,9-12,14-18,20,22-27,29-33,35-36,38-40,43,45,47-49,51-53,55,57,59,61-63,65-66,68-69,71-73,76,78-82,84,86-91,93-95,97-101,104,106,108,110-114,117,119,121-124,126-131,134,136,138,140-142,144-146,148-149,152-156,158,160-165,167-168
+cloudflare/references/tunnel/patterns.md
+  s_0bf1d948c2872e::t_c9e0485207f176 1-192
+cloudflare/references/turn/README.md
+  s_0bf1d948c2872e::t_87e41e0d5390cb 1-82
+cloudflare/references/turn/api.md
+  s_0bf1d948c2872e::t_4f132531c24654 1-239
+cloudflare/references/turn/configuration.md
+  s_0bf1d948c2872e::t_d5ecbbb4dcfc97 1-179
+cloudflare/references/turn/gotchas.md
+  s_0bf1d948c2872e::t_9cddd812d0a746 1-231
+cloudflare/references/turn/patterns.md
+  s_0bf1d948c2872e::t_1c24cb96036c76 1-213
+cloudflare/references/turnstile/README.md
+  s_0bf1d948c2872e::t_17dca70e1de0ee 1-99
+cloudflare/references/turnstile/api.md
+  s_0bf1d948c2872e::t_6f9da7809dd3eb 1-240
+cloudflare/references/turnstile/configuration.md
+  s_0bf1d948c2872e::t_4ce60ba5c974fa 1-222
+cloudflare/references/turnstile/gotchas.md
+  s_0bf1d948c2872e::t_928384891d82c8 1-218
+cloudflare/references/turnstile/patterns.md
+  s_0bf1d948c2872e::t_29afdfb8df390d 1-193
+cloudflare/references/vectorize/README.md
+  s_0bf1d948c2872e::t_34522e8f308c68 1-133
+cloudflare/references/vectorize/api.md
+  s_0bf1d948c2872e::t_9eeb0e3ecbdf8b 1-88
+cloudflare/references/vectorize/configuration.md
+  s_0bf1d948c2872e::t_50ca11aa350b26 1-88
+cloudflare/references/vectorize/gotchas.md
+  s_0bf1d948c2872e::t_92a1236c808ac8 1-76
+cloudflare/references/vectorize/patterns.md
+  s_0bf1d948c2872e::t_a7589b63a90f0f 1-90
+cloudflare/references/waf/README.md
+  s_0bf1d948c2872e::t_38fed7cb6d4dd0 1-113
+cloudflare/references/waf/api.md
+  s_0bf1d948c2872e::t_3acb3863f9a8a3 1-202
+cloudflare/references/waf/configuration.md
+  s_0bf1d948c2872e::t_206afbd9a412e5 1-203
+cloudflare/references/waf/gotchas.md
+  s_0bf1d948c2872e::t_5b83871cfdcc26 1-204
+cloudflare/references/waf/patterns.md
+  s_0bf1d948c2872e::t_3e1d41b0e2f3bb 1-197
+cloudflare/references/web-analytics/README.md
+  s_0bf1d948c2872e::t_04dfe22e9d48c1 1-141
+cloudflare/references/web-analytics/configuration.md
+  s_0bf1d948c2872e::t_58f665da9cabd0 1-76
+cloudflare/references/web-analytics/gotchas.md
+  s_0bf1d948c2872e::t_4332a79687cae6 1-82
+cloudflare/references/web-analytics/integration.md
+  s_0bf1d948c2872e::t_d9b7cb4d3a6436 1-60
+cloudflare/references/web-analytics/patterns.md
+  s_0bf1d948c2872e::t_f25b95c1154b73 1-91
+cloudflare/references/workerd/README.md
+  s_0bf1d948c2872e::t_929699787e51c3 1-78
+cloudflare/references/workerd/api.md
+  s_0bf1d948c2872e::t_40f9b091a7ee75 1-185
+cloudflare/references/workerd/configuration.md
+  s_0bf1d948c2872e::t_fbe970477b092c 1-183
+cloudflare/references/workerd/gotchas.md
+  s_0bf1d948c2872e::t_7d4e5186772ade 1-139
+cloudflare/references/workerd/patterns.md
+  s_0bf1d948c2872e::t_d52fd4ff9784da 1-192
+cloudflare/references/workers-ai/README.md
+  s_0bf1d948c2872e::t_fb359ff6d434ea 1-197
+cloudflare/references/workers-ai/api.md
+  s_0bf1d948c2872e::t_9142930a773f58 1-112
+cloudflare/references/workers-ai/configuration.md
+  s_0bf1d948c2872e::t_60d424c468b350 1-97
+cloudflare/references/workers-ai/gotchas.md
+  s_0bf1d948c2872e::t_c15ffe9cd6a816 1-114
+cloudflare/references/workers-ai/patterns.md
+  s_0bf1d948c2872e::t_ff30ee5ce6926a 1-120
+cloudflare/references/workers-for-platforms/README.md
+  s_0bf1d948c2872e::t_081daa924e76d4 1-89
+cloudflare/references/workers-for-platforms/api.md
+  s_0bf1d948c2872e::t_fcb53533846e5a 1-196
+cloudflare/references/workers-for-platforms/configuration.md
+  s_0bf1d948c2872e::t_73125dc2c9f2b1 1-167
+cloudflare/references/workers-for-platforms/gotchas.md
+  s_0bf1d948c2872e::t_78249302b138ba 1-134
+cloudflare/references/workers-for-platforms/patterns.md
+  s_0bf1d948c2872e::t_5db0fdbf0f8ad8 1-188
+cloudflare/references/workers-playground/README.md
+  s_0bf1d948c2872e::t_0fa7ef4745e381 1-127
+cloudflare/references/workers-playground/api.md
+  s_0bf1d948c2872e::t_98fbfd65fe33ae 1-101
+cloudflare/references/workers-playground/configuration.md
+  s_0bf1d948c2872e::t_61ae26d8262465 1-163
+cloudflare/references/workers-playground/gotchas.md
+  s_0bf1d948c2872e::t_fcb716f52a9817 1-88
+cloudflare/references/workers-playground/patterns.md
+  s_0bf1d948c2872e::t_c081190ffd0cd8 1-132
+cloudflare/references/workers-vpc/README.md
+  s_0bf1d948c2872e::t_2ae0c5ee7e6fa6 1-127
+cloudflare/references/workers-vpc/api.md
+  s_0bf1d948c2872e::t_ecf0fead972113 1-202
+cloudflare/references/workers-vpc/configuration.md
+  s_0bf1d948c2872e::t_99bfb3817ea442 1-147
+cloudflare/references/workers-vpc/gotchas.md
+  s_0bf1d948c2872e::t_eb1e6fcbfdb443 1-167
+cloudflare/references/workers-vpc/patterns.md
+  s_0bf1d948c2872e::t_46b468d8850899 1-209
+cloudflare/references/workers/README.md
+  s_0bf1d948c2872e::t_f5c47ed61b1d70 1-108
+cloudflare/references/workers/api.md
+  s_0bf1d948c2872e::t_f2d105df564031 1-195
+cloudflare/references/workers/configuration.md
+  s_0bf1d948c2872e::t_eeabfee12b1fd1 1-185
+cloudflare/references/workers/frameworks.md
+  s_0bf1d948c2872e::t_4fa561a418c9ae 1-197
+cloudflare/references/workers/gotchas.md
+  s_0bf1d948c2872e::t_934ee48aaff64d 1-137
+cloudflare/references/workers/patterns.md
+  s_0bf1d948c2872e::t_f4ab3d56d35ffd 1-198
+cloudflare/references/workflows/README.md
+  s_0bf1d948c2872e::t_6b8deca161e314 1-77
+cloudflare/references/workflows/api.md
+  s_0bf1d948c2872e::t_84cb38eda82324 1,3,5-8,10-12,14-15,17-22,24,26-34,36-46,49,51-53,55-60,62-63,65-67,69-70,72-74,76,78-80,82-83,85-86,88-94,96-119,121-150,152-163,166-176,178-218
+cloudflare/references/workflows/configuration.md
+  s_0bf1d948c2872e::t_bc9569b0ea01ce 1-152
+cloudflare/references/workflows/gotchas.md
+  s_0bf1d948c2872e::t_2b3eb748fbcabd 1-90
+cloudflare/references/workflows/patterns.md
+  s_0bf1d948c2872e::t_de76f5f2f353e5 1-175
+cloudflare/references/wrangler/README.md
+  s_0bf1d948c2872e::t_7308fa2450deec 1-135
+cloudflare/references/wrangler/api.md
+  s_0bf1d948c2872e::t_28269d20dc536a 1-188
+cloudflare/references/wrangler/configuration.md
+  s_0bf1d948c2872e::t_0c41049a9ec275 1-197
+cloudflare/references/wrangler/gotchas.md
+  s_0bf1d948c2872e::t_f00af41cb222fa 1-197
+cloudflare/references/wrangler/patterns.md
+  s_0bf1d948c2872e::t_040282f0fd6ace 1-209
+cloudflare/references/zaraz/IMPLEMENTATION_SUMMARY.md
+  s_0bf1d948c2872e::t_c99659df2a0a6c 1-121
+cloudflare/references/zaraz/README.md
+  s_0bf1d948c2872e::t_0a0395f976210e 1-111
+cloudflare/references/zaraz/api.md
+  s_0bf1d948c2872e::t_57ade682fc0ab1 1-112
+cloudflare/references/zaraz/configuration.md
+  s_0bf1d948c2872e::t_805e2cd416f7cc 1-90
+cloudflare/references/zaraz/gotchas.md
+  s_0bf1d948c2872e::t_df36afb0ba9ae2 1-81
+cloudflare/references/zaraz/patterns.md
+  s_0bf1d948c2872e::t_cc96aac0481dc8 1-74
+web-perf/SKILL.md
+  s_0bf1d948c2872e::t_452db75c86ab1d 1-201
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "db15c4b38c133dcb51e56f976f3225fde1fc36bd",
+  "prompts": {},
+  "sessions": {
+    "s_0bf1d948c2872e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "020e47ac-2f30-4ee3-8f63-4e0f68aad2d5",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "AnimeshRy <ani16september@gmail.com>"
+    }
+  }
+}
