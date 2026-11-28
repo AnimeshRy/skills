@@ -1,0 +1,5 @@
+interface:
+  display_name: "Exec Plan"
+  short_description: "Create, resume or close a persistent plan"
+policy:
+  allow_implicit_invocation: false

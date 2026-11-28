@@ -1,0 +1,5 @@
+interface:
+  display_name: "Update Context"
+  short_description: "Persist durable knowledge from a change"
+policy:
+  allow_implicit_invocation: false

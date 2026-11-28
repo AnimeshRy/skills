@@ -1,0 +1,5 @@
+interface:
+  display_name: "Doc Garden"
+  short_description: "Fix docs that drifted from the code"
+policy:
+  allow_implicit_invocation: false

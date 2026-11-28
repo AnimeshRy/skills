@@ -1,0 +1,5 @@
+interface:
+  display_name: "Init Harness"
+  short_description: "Set up AGENTS.md and project docs"
+policy:
+  allow_implicit_invocation: false
