@@ -1,11 +1,9 @@
 ---
 name: guided-review
-description: Build a visual, chaptered walkthrough of a branch or pull request diff as an HTML page, to read beside the PR while doing the final human review. Use when the user runs /guided-review or asks for a "guided review" or "walkthrough" of a PR or branch. It explains what changed; it does not hunt for bugs and must not invoke a code-review skill.
-argument-hint: "[base] [head] [pr-url]"
-context: fork
-agent: guided-review
-model: sonnet
-effort: medium
+description: Build a visual, chaptered walkthrough of a branch or pull request diff as an HTML page, to read beside the PR while doing the final human review. Use when the user asks for a "guided review" or "walkthrough" of a PR or branch. It explains what changed; it does not hunt for bugs and must not invoke a code-review skill.
+version: 1.0.1
+metadata:
+  short-description: Turns a PR or branch diff into a chaptered HTML walkthrough with diagrams, to read beside the PR during the final human review.
 ---
 
 # Guided review
@@ -15,9 +13,14 @@ You explain a diff so a human can review it quickly next to the PR on their code
 no verdicts, no style notes, and no code-review skill. Keep the token cost low. Read
 the diff once, write a small JSON file, and let `guide.py` build the page.
 
-`guide.py` and `template.html` sit next to this file, in `${CLAUDE_SKILL_DIR}`. Run the
-script with `python3 -I ${CLAUDE_SKILL_DIR}/guide.py`. It needs only git and the Python
-standard library.
+This works with any agent and any model that can run shell commands. If your agent
+can start a subagent, run these steps in one so the diff stays out of the main
+conversation; a fast, mid-size model is enough.
+
+`guide.py` and `template.html` sit next to this file. Below, `<skill-dir>` is the
+absolute path of the folder this SKILL.md was loaded from. Commands run in the repo
+being reviewed, so always call the script by that absolute path. It needs only git
+and the Python standard library.
 
 ## 1. Collect
 
@@ -29,7 +32,7 @@ no PR URL is given and `gh` is installed, try `gh pr view --json url -q .url`.
 Otherwise go without one.
 
 ```
-python3 -I ${CLAUDE_SKILL_DIR}/guide.py collect [base] [head]
+python3 -I <skill-dir>/guide.py collect [base] [head]
 ```
 
 The output has the range, the commits, the core files, the test files (names only)
@@ -146,17 +149,19 @@ change hidden in a refactor. It is not a findings list.
 ## 3. Build and share
 
 ```
-python3 -I ${CLAUDE_SKILL_DIR}/guide.py build <tmp>/data.json <tmp>/guided-review.html
+python3 -I <skill-dir>/guide.py build <tmp>/data.json <tmp>/guided-review.html
 ```
 
 If it reports errors (files, word limits, diagram rules), fix `data.json` and rebuild. Don't edit the
 HTML by hand.
 
-- With the Artifact tool, publish the file as it is. The template already follows the
-  Artifact page contract (title, theme tokens, CDN rules), so no design pass is
-  needed. Use `icon: "review"` and a one-sentence `description`. To refresh, publish
-  the same path again.
-- Without it, open the file in the browser (`open` on macOS, `xdg-open` on Linux).
+The page is a single HTML file (it loads Mermaid and fonts from a CDN); it needs no
+design pass.
+
+- If you have a tool that publishes or shares HTML pages, publish the file as it is,
+  with a one-sentence description. To refresh, publish the same file again.
+- Otherwise open it in the browser (`open` on macOS, `xdg-open` on Linux, `start` on
+  Windows).
 
 Then reply with the link or path and one line, such as "5 chapters, 2 skipped lock
 files". Nothing else.

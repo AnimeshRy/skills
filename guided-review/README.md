@@ -1,6 +1,6 @@
 # guided-review
 
-A Claude Code skill that turns a branch or pull request diff into a guided
+An agent skill that turns a branch or pull request diff into a guided
 walkthrough page. You open it next to the PR during the final human review, read one
 chapter at a time, and mark files as viewed on your code host as you go.
 
@@ -23,57 +23,53 @@ are green, changed parts amber, and removed parts red.
 
 ## Install
 
-You need Claude Code, `git` and `python3` (standard library only). Tested on Claude
-Code 2.1.292.
+It works in any agent that loads Agent Skills (a folder with a `SKILL.md`) and can run
+shell commands, such as Claude Code, Codex, Pi, Cursor or Gemini CLI, with any model.
+You need `git` and `python3` (standard library only).
+
+From 1mg SkillHub:
 
 ```sh
-npx skills add AnimeshRy/skills --skill guided-review -g -a claude-code
+skillhub install @global/guided-review --agent <your-agent>
 ```
 
-Then start a new Claude Code session so it picks up the skill.
-
-The skill runs in its own background agent on Sonnet, so the diff stays out of your
-main conversation. The optional agent file in `agents/` also limits that agent to the
-four tools it needs (Bash, Read, Write, Artifact). To add it:
+With [skills](https://github.com/vercel-labs/skills) or
+[skillshare](https://github.com/runkids/skillshare):
 
 ```sh
-mkdir -p ~/.claude/agents
-cp ~/.claude/skills/guided-review/agents/guided-review.md ~/.claude/agents/
+npx skills add AnimeshRy/skills --skill guided-review -g
+# or
+skillshare install github.com/AnimeshRy/skills --skill guided-review && skillshare sync
 ```
 
-<details>
-<summary>Other ways to install</summary>
+By hand, copy the `guided-review` folder into your agent's skills folder (for
+example `~/.agents/skills/`). Start a new session so the agent picks it up.
 
-With [skillshare](https://github.com/runkids/skillshare):
+### Optional subagent
 
-```sh
-skillshare install github.com/AnimeshRy/skills --skill guided-review
-skillshare sync
-```
-
-By hand:
-
-```sh
-git clone --depth 1 https://github.com/AnimeshRy/skills /tmp/animeshry-skills
-cp -r /tmp/animeshry-skills/guided-review ~/.claude/skills/
-```
-
-</details>
+`agents/guided-review.md` is a subagent definition in the common Markdown format. In
+an agent that supports subagents (Claude Code, Pi with pi-subagents), it lets the run
+happen in its own context so the diff stays out of your main conversation. Copy or
+link it into that agent's agents folder. Agents without subagents run the skill
+inline; `SKILL.md` holds every instruction it needs.
 
 ## Use
 
-From inside the repository you're reviewing:
+From inside the repository you're reviewing, ask your agent:
 
 ```text
-/guided-review                                  # current branch vs the default branch
-/guided-review main feature/coupons             # any base and head
-/guided-review main HEAD <pr-url>               # also link each file into the PR diff
-/guided-review abc123^1 abc123 <pr-url>         # an already-merged PR, by merge commit
+guided review of this branch                         # current branch vs the default branch
+guided review of main..feature/coupons               # any base and head
+guided review of this branch, PR <pr-url>            # also link each file into the PR diff
+guided review of merge commit abc123, PR <pr-url>    # an already-merged PR
 ```
 
-It runs in the background and replies with a link to the page. With Claude Code's
-Artifact tool, that's a private claude.ai page you can share. Without it, the skill
-opens a local HTML file in your browser.
+Agents with skill commands can also run it directly, for example `/guided-review` or
+`/skill:guided-review`.
+
+It replies with a link or a path to the page. If your agent has a tool that publishes
+HTML pages, you get a shareable link; otherwise it opens a local HTML file in your
+browser.
 
 ## How it works
 
@@ -92,7 +88,7 @@ same.
 ## Cost
 
 Reading the diff is the main cost. On a 3,500-line frontend PR (33 files), one run
-used about 117k tokens over 7 tool calls in under 3 minutes on Sonnet. Small PRs cost
+used about 117k tokens over 7 tool calls in under 3 minutes on a mid-size model. Small PRs cost
 much less.
 
 ## Limits
